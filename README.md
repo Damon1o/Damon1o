@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="assets/hero.gif" width="100%" alt="DAMON LIN in huge block letters beside a rocket drawn in black square dots. The page turns black, the rocket bursts into its parts, labelled engines (three VEX teams), tanks (CyberPatriot, Science Olympiad), avionics (8 pixel research) and fairing (crew extras), then snaps back together.">
+  <a href="https://damonlin.vercel.app"><img src="assets/hero.gif" width="100%" alt="DAMON LIN in huge block letters beside a rocket drawn in black square dots. The page turns black, the rocket bursts into its parts, labelled engines (three VEX teams), tanks (CyberPatriot, Science Olympiad), avionics (8 pixel research) and fairing (crew extras), then snaps back together."></a>
 </p>
 
 # Damon Lin
 
 I build robots and the software that runs them, then test what makes them fail. I go to Wellington C. Mepham High School, class of 2029, and I want to be an aerospace engineer.
+
+**[See my portfolio: damonlin.vercel.app](https://damonlin.vercel.app)**. Scroll to launch the rocket.
 
 ## Engines: three VEX teams
 
@@ -61,4 +63,4 @@ Kiko is my dog. My playlist opens with Silver Lining by grentperez.
   </a>
 </p>
 
-[Email](mailto:damonlin.contact@gmail.com) · [GitHub](https://github.com/Damon1o) · [LinkedIn](https://www.linkedin.com/in/damon1o)
+[Portfolio](https://damonlin.vercel.app) · [Email](mailto:damonlin.contact@gmail.com) · [GitHub](https://github.com/Damon1o) · [LinkedIn](https://www.linkedin.com/in/damon1o)
